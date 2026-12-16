@@ -1,0 +1,419 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plants.s710\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-17 00:35+0300\n"
+"Last-Translator: SovaDev <76030464+SovaDevLabs@users.noreply.github.com>\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#: ../qml/pages/ImportPage.qml:13
+msgid "Load image"
+msgstr "Загрузить изображение"
+
+#: ../qml/pages/MainPage.qml:20 Plants.desktop.in.h:1
+msgid "Plants"
+msgstr "Растения"
+
+#: ../qml/pages/MainPage.qml:66
+msgid "Identification failed"
+msgstr "Не удалось распознать растение"
+
+#: ../qml/pages/MainPage.qml:67
+msgid "Failed to send identification request to Pl@ntNet (%1)."
+msgstr "Не удалось отправить запрос на распознавание в Pl@ntNet (%1)."
+
+#: ../qml/pages/MainPage.qml:84 ../qml/util/Dialogs.qml:98
+msgid "Failed to init storage directory"
+msgstr "Не удалось подготовить папку для хранения данных"
+
+#: ../qml/pages/MainPage.qml:85 ../qml/util/Dialogs.qml:99
+msgid "Storage directory could not be initialized (%1)."
+msgstr "Не удалось подготовить папку для хранения данных (%1)."
+
+#: ../qml/pages/MainPage.qml:109
+msgid "No plants identified yet"
+msgstr "Распознанных растений пока нет"
+
+#: ../qml/pages/MainPage.qml:119 ../qml/pages/RequestPage.qml:18
+msgid "New identification"
+msgstr "Распознать растение"
+
+#: ../qml/pages/MainPage.qml:123
+msgid "API Key missing"
+msgstr "Отсутствует ключ API"
+
+#: ../qml/pages/MainPage.qml:124
+msgid ""
+"The Pl@ntNet API-Key has not been configured yet. Without this, the app will"
+" not work."
+msgstr "Ключ API Pl@ntNet не настроен. Он нужен для распознавания растений."
+
+#: ../qml/pages/MainPage.qml:167
+msgid "Delete plant?"
+msgstr "Удалить растение?"
+
+#: ../qml/pages/MainPage.qml:168
+msgid "Shall the plant '%1' be deleted? This operation can not be undone."
+msgstr "Удалить растение «%1»? Это действие нельзя отменить."
+
+#: ../qml/pages/MainPage.qml:169
+msgid "Delete"
+msgstr "Удалить"
+
+#: ../qml/pages/MainPage.qml:170 ../qml/util/Dialogs.qml:18
+msgid "Cancel"
+msgstr "Отмена"
+
+#: ../qml/pages/MainPage.qml:177
+msgid "Deleting plant failed"
+msgstr "Не удалось удалить растение"
+
+#: ../qml/pages/MainPage.qml:178
+msgid "Plant could not be deleted (%1)."
+msgstr "Не удалось удалить растение (%1)."
+
+#: ../qml/pages/MainPage.qml:192
+msgid "1 identified plant"
+msgstr "Растений в каталоге: 1"
+
+#: ../qml/pages/MainPage.qml:193
+msgid "%1 identified plants"
+msgstr "Растений в каталоге: %1"
+
+#: ../qml/pages/PlantPage.qml:17
+msgid "Plant details"
+msgstr "Сведения о растении"
+
+#: ../qml/pages/RequestPage.qml:40
+msgid ""
+"Add up to 5 images for identification. The images must be of the same plant."
+" The more images are provided, the better the identification result will be."
+msgstr ""
+"Добавьте до 5 фотографий одного и того же растения. Чем больше фотографий, "
+"тем точнее распознавание."
+
+#: ../qml/pages/RequestPage.qml:41
+msgid ""
+"Pl@ntNet recommends images with the smaller side larger than 600px and "
+"smaller than 2000px. Ideally a square image zoomed on the organ around "
+"1280x1280px."
+msgstr ""
+"Pl@ntNet рекомендует изображения с короткой стороной больше 600 и меньше "
+"2000 пикселей. Лучше всего подойдёт квадратный снимок части растения крупным"
+" планом, примерно 1280 × 1280 пикселей."
+
+#: ../qml/pages/RequestPage.qml:69
+msgid "Identify"
+msgstr "Распознать"
+
+#: ../qml/pages/ResultsPage.qml:20
+msgid "Identification results"
+msgstr "Результаты распознавания"
+
+#: ../qml/pages/ResultsPage.qml:40
+msgid "1 result found"
+msgstr "Найдено результатов: 1"
+
+#: ../qml/pages/ResultsPage.qml:41
+msgid "%1 results found"
+msgstr "Найдено результатов: %1"
+
+#: ../qml/pages/ResultsPage.qml:180
+msgid "Saving result failed"
+msgstr "Не удалось сохранить результат"
+
+#: ../qml/pages/ResultsPage.qml:181
+msgid "Result could not be saved (%1)."
+msgstr "Не удалось сохранить результат (%1)."
+
+#: ../qml/pages/SettingsPage.qml:33
+msgid "API key valid"
+msgstr "Ключ API действителен"
+
+#: ../qml/pages/SettingsPage.qml:34
+msgid "The Pl@ntNet API key works correctly."
+msgstr "Ключ API Pl@ntNet работает."
+
+#: ../qml/pages/SettingsPage.qml:36
+msgid "API key test failed"
+msgstr "Не удалось проверить ключ API"
+
+#: ../qml/pages/SettingsPage.qml:42
+msgid "Settings"
+msgstr "Настройки"
+
+#: ../qml/pages/SettingsPage.qml:69
+msgid "Pl@ntNet API key"
+msgstr "Ключ API Pl@ntNet"
+
+#: ../qml/pages/SettingsPage.qml:86
+msgid ""
+"In order to use the Pl@ntNet plant identification service, it is necessary to register at their website as developer and obtain an API-Key. This key needs to be configured within this app.\n"
+"\n"
+"Please visit <a href=\"https://my.plantnet.org/signup\">https://my.plantnet.org/signup</a> and create a developer account. Afterwards visit <a href=\"https://my.plantnet.org/account\">https://my.plantnet.org/account</a> and click the eye-symbol at the very top (\"my API key\") to show the API-Key. Copy this key and paste it into the below text input field."
+msgstr ""
+"Для распознавания растений через Pl@ntNet нужно зарегистрироваться на сайте сервиса как разработчик и получить ключ API. Этот ключ нужно указать в настройках приложения.\n"
+"\n"
+"Создайте аккаунт разработчика на странице <a href=\"https://my.plantnet.org/signup\">https://my.plantnet.org/signup</a>. Затем откройте <a href=\"https://my.plantnet.org/account\">https://my.plantnet.org/account</a> и нажмите на значок глаза вверху страницы рядом с надписью «my API key». Скопируйте ключ и вставьте его в поле ниже."
+
+#: ../qml/pages/SettingsPage.qml:104
+msgid "API-Key:"
+msgstr "Ключ API:"
+
+#: ../qml/pages/SettingsPage.qml:116
+msgid "Enter API-Key"
+msgstr "Введите ключ API"
+
+#: ../qml/pages/SettingsPage.qml:134
+msgid "Save"
+msgstr "Сохранить"
+
+#: ../qml/pages/SettingsPage.qml:148
+msgid "Hide API-Key"
+msgstr "Скрыть ключ API"
+
+#: ../qml/pages/SettingsPage.qml:149
+msgid "Show API-Key"
+msgstr "Показать ключ API"
+
+#: ../qml/pages/SettingsPage.qml:166
+msgid "Test key"
+msgstr "Проверить ключ"
+
+#: ../qml/pages/SettingsPage.qml:196
+msgid "Keep display on while using the app"
+msgstr "Не выключать экран, пока открыто приложение"
+
+#: ../qml/util/Dialogs.qml:17
+msgid "Okay"
+msgstr "ОК"
+
+#: ../qml/util/Dialogs.qml:50 ../qml/util/Dialogs.qml:105
+msgid "Close"
+msgstr "Закрыть"
+
+#: ../qml/util/Dialogs.qml:70
+msgid "Select plant part"
+msgstr "Выберите часть растения"
+
+#: ../qml/util/Dialogs.qml:83
+msgid "Select"
+msgstr "Выбрать"
+
+#: ../qml/util/Disclaimer.qml:50
+msgid ""
+"This app uses the online service of Pl@ntNet (plantnet.org) to identify "
+"plants. Photos will be uploaded to Pl@ntNet for recognition, and the result "
+"will show a probability of correctness. This means, results provided by the "
+"service could be wrong, or some plants can maybe not be identified at all."
+msgstr ""
+"Приложение использует онлайн-сервис Pl@ntNet (plantnet.org) для "
+"распознавания растений. Фотографии отправляются в Pl@ntNet, а в результатах "
+"указана вероятность правильного определения. Сервис может ошибаться, а "
+"некоторые растения могут остаться нераспознанными."
+
+#: ../qml/util/Disclaimer.qml:56
+msgid "Accept"
+msgstr "Принять"
+
+#: ../qml/util/LoadingScreen.qml:37
+msgid "Plant is being identified, please wait."
+msgstr "Подождите, идёт распознавание растения."
+
+#: ../qml/util/PlantCard.qml:57
+msgid "Name"
+msgstr "Название"
+
+#: ../qml/util/PlantCard.qml:144
+msgid "Common names"
+msgstr "Обиходные названия"
+
+#: ../qml/util/PlantCard.qml:163
+msgid "Save this result"
+msgstr "Сохранить результат"
+
+#: ../qml/util/PlantItem.qml:54
+msgid "Tap to add new image"
+msgstr "Нажмите, чтобы добавить фотографию"
+
+#: ../qml/util/PlantItem.qml:143
+msgid "Organ"
+msgstr "Часть растения"
+
+#: ../qml/util/PlantUtils.qml:11
+msgid "Auto"
+msgstr "Авто"
+
+#: ../qml/util/PlantUtils.qml:14
+msgid "Leaf"
+msgstr "Лист"
+
+#: ../qml/util/PlantUtils.qml:17
+msgid "Flower"
+msgstr "Цветок"
+
+#: ../qml/util/PlantUtils.qml:20
+msgid "Fruit"
+msgstr "Плод"
+
+#: ../qml/util/PlantUtils.qml:23
+msgid "Bark"
+msgstr "Кора"
+
+#: src/plant.cpp:57
+msgid "No source images in identification result"
+msgstr "В результатах распознавания нет исходных изображений"
+
+#: src/plant.cpp:71
+msgid "Own photo"
+msgstr "Собственная фотография"
+
+#: src/plant.cpp:77
+msgid "Failed to save source images for plant: "
+msgstr "Не удалось сохранить исходные изображения растения: "
+
+#: src/plant.cpp:99 src/plant.cpp:103
+msgid "Failed to save plant JSON: "
+msgstr "Не удалось сохранить данные растения в JSON: "
+
+#: src/plant.cpp:121
+msgid "Failed to open plant JSON: "
+msgstr "Не удалось открыть файл JSON с данными растения: "
+
+#: src/plant.cpp:129
+msgid "Failed to open plant JSON #2: "
+msgstr "Не удалось открыть файл JSON с данными растения (№ 2): "
+
+#: src/plant.cpp:146
+msgid "Failed to read plant JSON: "
+msgstr "Не удалось прочитать данные растения из JSON: "
+
+#: src/plant.cpp:151
+msgid "Unexpected/malformed plant JSON #1"
+msgstr "Некорректные данные растения в JSON (№ 1)"
+
+#: src/plant.cpp:156
+msgid "Unexpected/malformed plant JSON #2"
+msgstr "Некорректные данные растения в JSON (№ 2)"
+
+#: src/plant.cpp:175
+msgid "Unexpected/malformed plant JSON #3"
+msgstr "Некорректные данные растения в JSON (№ 3)"
+
+#: src/plant.cpp:194 src/plant.cpp:202
+msgid "Failed to open plant image: "
+msgstr "Не удалось открыть фотографию растения: "
+
+#: src/plantsmodel.cpp:63
+msgid "Failed to determine writable app data storage location"
+msgstr "Не удалось определить папку приложения с доступом на запись"
+
+#: src/plantsmodel.cpp:72
+msgid "App data storage location inaccessible"
+msgstr "Папка данных приложения недоступна"
+
+#: src/plantsmodel.cpp:73
+msgid "can't create subfolder:"
+msgstr "не удалось создать вложенную папку:"
+
+#: src/plantsmodel.cpp:186
+msgid "Failed to save plant"
+msgstr "Не удалось сохранить растение"
+
+#: src/plantsmodel.cpp:210 src/plantsmodel.cpp:216
+msgid "Failed to delete plant (plant unknown)"
+msgstr "Не удалось удалить растение (растение не найдено)"
+
+#: src/plantsmodel.cpp:233
+msgid "Failed to delete plant image from storage directory (%1)"
+msgstr "Не удалось удалить фотографию растения из папки хранения (%1)"
+
+#: src/plantsmodel.cpp:240
+msgid "Failed to delete plant from storage directory (%1)"
+msgstr "Не удалось удалить растение из папки хранения (%1)"
+
+#: qml/pages/MainPage.qml:123
+msgid "All"
+msgstr "Все"
+
+#: qml/pages/MainPage.qml:186
+msgid "No plants with this tag"
+msgstr "Нет растений с этой меткой"
+
+#: qml/pages/PlantPage.qml:44
+msgid "Tags"
+msgstr "Метки"
+
+#: qml/pages/PlantPage.qml:75
+msgid "Add a tag..."
+msgstr "Добавить метку…"
+
+#: qml/pages/PlantPage.qml:84
+msgid "Add"
+msgstr "Добавить"
+
+#: qml/pages/PlantPage.qml:135 qml/pages/PlantPage.qml:148
+msgid "Failed to update tags"
+msgstr "Не удалось обновить метки"
+
+#: qml/pages/RequestPage.qml:92
+msgid "Image recommendations"
+msgstr "Рекомендации к фотографиям"
+
+#: qml/pages/ResultsPage.qml:190
+msgid "Plant saved"
+msgstr "Растение сохранено"
+
+#: src/identification.cpp:249
+msgid "Invalid API key"
+msgstr "Недействительный ключ API"
+
+#: src/identification.cpp:251
+msgid "Network error, please check your connection"
+msgstr "Ошибка сети. Проверьте подключение"
+
+#: src/identification.cpp:253
+msgid "Unexpected server response (%1)"
+msgstr "Неожиданный ответ сервера (%1)"
+
+#: src/identification.cpp:299
+msgid ""
+"The configured Pl@ntNet API key was rejected. Please check it in the app "
+"settings."
+msgstr ""
+"Сервис Pl@ntNet отклонил ключ API. Проверьте ключ в настройках приложения."
+
+#: src/identification.cpp:305
+msgid "Pl@ntNet's request quota has been reached. Please try again later."
+msgstr "Исчерпан лимит запросов Pl@ntNet. Повторите попытку позже."
+
+#: src/identification.cpp:311
+msgid "Pl@ntNet's server encountered an error. Please try again later."
+msgstr "Ошибка на сервере Pl@ntNet. Повторите попытку позже."
+
+#: src/identification.cpp:317
+msgid "Could not reach Pl@ntNet. Please check your network connection."
+msgstr ""
+"Не удалось подключиться к Pl@ntNet. Проверьте подключение к интернету."
+
+#: src/identification.cpp:323
+msgid "Failed to process identification (%1/%2)"
+msgstr "Не удалось обработать результат распознавания (%1/%2)"
+
+#: src/identification.cpp:336
+msgid "Unexpected/malformed response received"
+msgstr "Получен неожиданный или некорректный ответ"
+
+#: src/plantsmodel.cpp:272
+msgid "Failed to update plant (plant unknown)"
+msgstr "Не удалось обновить растение (растение не найдено)"
+
+#: qml/util/Disclaimer.qml:40
+msgid "Disclaimer"
+msgstr "О распознавании растений"
