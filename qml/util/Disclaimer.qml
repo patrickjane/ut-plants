@@ -37,7 +37,7 @@ Rectangle {
          anchors.horizontalCenter: parent.horizontalCenter
          font.pointSize: units.gu(2)
          color: "#232323"
-         text: "Disclaimer"
+         text: i18n.tr("Disclaimer")
       }
 
       Text {

@@ -7,6 +7,7 @@ file(GLOB PO_FILES *.po)
 
 list(APPEND I18N_SRC_FILES
     ${CMAKE_SOURCE_DIR}/src/network.cpp
+    ${CMAKE_SOURCE_DIR}/src/identification.cpp
     ${CMAKE_SOURCE_DIR}/src/plant.cpp
     ${CMAKE_SOURCE_DIR}/src/plantsmodel.cpp
     ${CMAKE_SOURCE_DIR}/src/plantsimageprovider.cpp
